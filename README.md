@@ -1,53 +1,61 @@
-# Challenge Alura - Amigo Secreto
+# 🎁 Challenge Alura - Amigo Secreto (Mejorado)
 
-Este desafío consiste en una aplicación que permite a los usuarios ingresar nombres de amigos en una lista, realizar un sorteo aleatorio y determinar quién es el **"Amigo Secreto"**. Los usuarios pueden agregar nombres a través de un campo de texto y un botón **"Añadir"**, visualizar la lista y, finalmente, hacer clic en **"Sortear Amigo"** para seleccionar un nombre aleatorio, mostrando el resultado en pantalla.
+Aplicación web interactiva que permite crear una lista de participantes, evitar duplicados (sin importar mayúsculas/minúsculas), sortear amigos secretos sin repetir y reiniciar el juego cuando quieras.
 
-## Funcionalidades ⚙️
+## ✅ Funcionalidades
 
-- ✍️**Agregar nombres:** Los usuarios pueden ingresar nombres en un campo de texto y hacer clic en **"Añadir"** para agregarlos a la lista.
+- ✍️ **Agregar nombres**: Ingresa nombres y agrégalos con un clic.
+- 🔄 **Normalización inteligente**: Evita duplicados como Carol, CAROL, caRol .
+- ❌ **Eliminar nombres**: Cada nombre tiene un botón para eliminarlo individualmente.
+- 🎲 **Sorteo justo**: Asigna un amigo secreto diferente a cada participante.
+- 🔊 **Sonido al sortear**: Pequeño efecto de campana al revelar los resultados.
+- 🔄 **Reiniciar juego**: Borra todo y empieza de nuevo cuando quieras.
+- 📱 **Diseño responsivo**: Funciona en celulares, tablets y escritorio.
 
-   ![Agregar nombre](./assets/readme/funcion1.png)
+## 🚀 Cómo empezar
 
-- ❗**Validación de entrada:** Si el campo de texto está vacío o contiene caracteres no válidos, el sistema mostrará una alerta solicitando un nombre válido.
+### Requisitos
+Navegador moderno (Chrome, Firefox, Edge, etc.).  
+(Opcional) Extensión Live Server de VS Code para desarrollo local.
 
-   ![Alerta de validación](./assets/readme/funcion2.png)
+### Instalación
+1. Clona o descarga el repositorio:
+   ```bash
+   git clone https://github.com/Sodi0/challenge-amigo-secreto_esp-main.git
+   ```
+2. Entra en la carpeta:
+   ```bash
+   cd challenge-amigo-secreto_esp-main
+   ```
+3. Abre index.html en tu navegador o usa Live Server.
 
-- 👀**Visualización dinámica:** Los nombres ingresados aparecerán en una lista actualizada automáticamente debajo del campo de entrada.
+## 🧪 Tecnologías usadas
 
-   ![Lista de nombres](./assets/readme/funcion3.png)
+- HTML: Estructura y accesibilidad.
+- CSS: Estilos, animaciones y diseño responsivo.
+- JavaScript: Lógica del sorteo, validaciones y dinamismo.
 
-- 🎲**Sorteo aleatorio:** Al hacer clic en el botón **"Sortear Amigo"**, el sistema seleccionará aleatoriamente un nombre de la lista y lo mostrará en pantalla.
+## 📸 Capturas de pantalla (próximamente)
 
-   ![Resultado sorteo](./assets/readme/funcion4.png)
+- Agregar nombres
+![Texto alternativo](./assets/readme/funcion1.png)
+- Lista con eliminar
+![Texto alternativo](./assets/readme/e1.png)
+- Evalúa datos repetidos
+![Texto alternativo](./assets/readme/funcion2.png)
+- Resultado del sorteo
+- Lista con eliminar
+![Texto alternativo](./assets/readme/funcion4.png)
 
-## Comenzando 🚀
+## 🧩 ¿Qué aprendimos?
 
-Sigue estos pasos para obtener una copia del proyecto y empezar a trabajar localmente.
+- Normalización de cadenas (toLowerCase(), trim()).
+- Manipulación del DOM dinámica.
+- Arrays y algoritmos de sorteo sin repetición.
+- Eventos y experiencia de usuario (sonidos, animaciones).
+- Accesibilidad básica (aria-live, role).
 
-### Pre-requisitos 📋
+## 📝 Licencia
 
-No necesitas herramientas adicionales para ejecutar este proyecto. Solo asegúrate de tener un navegador web como Firefox, Chrome, o sus variaciones. Si trabajas con Visual Studio Code, puedes utilizar la extensión [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) para una experiencia más fluida.
-
-### Instalación 🔧
-
-1. Clona el repositorio en tu máquina local:
-    ```bash
-    git clone https://github.com/Sodi0/challenge-amigo-secreto_esp-main.git
-    ```
-
-2. Navega al directorio del proyecto:
-    ```bash
-    cd challenge-amigo-secreto_esp-main
-    ```
-
-3. Abre el archivo `index.html` en tu navegador favorito para empezar a usar la aplicación.
-
-### Ejecución local 🔥
-
-Este proyecto no requiere ninguna instalación adicional. Simplemente abre el archivo `index.html` en tu navegador y empieza a usar la aplicación.
-
-## Construido con 🛠️
-
-- [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML) - Para la estructura y diseño de la página.
-- [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS) - Para los estilos visuales.
-- [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript) - Para la lógica de la aplicación (agregar nombres, realizar el sorteo, etc.).
+Proyecto educativo sin licencia. Siéntete libre de usarlo, mejorarlo y compartirlo.
+```
